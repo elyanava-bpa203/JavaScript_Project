@@ -1,0 +1,600 @@
+@media (max-width: 576px) {
+    .container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .section-header h2 {
+        font-size: 22px;
+    }
+
+    .section-header .view-all {
+        font-size: 14px;
+    }
+
+    .card-body {
+        padding: 10px;
+    }
+
+    .badge_new,
+    .badge_discount {
+        padding: 3px 6px;
+        font-size: 10px;
+        top: 8px;
+        left: 8px;
+    }
+
+    .card-text {
+        font-size: 12px;
+    }
+}
+
+
+
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #007878;
+    color: white;
+    padding: 10px 60px;
+}
+
+.phone_number {
+    display: flex;
+    align-items: center;
+}
+
+.phone_number i {
+    margin-right: 8px;
+}
+
+.sag_ust p {
+    font-size: 14px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 70px;
+
+}
+
+.search {
+
+    display: flex;
+    align-items: center;
+    background-color: #f7f7f7;
+    border-radius: 5px;
+    padding: 0 15px;
+    width: 504px;
+    height: 48px;
+    border: 1px solid transparent;
+}
+
+.search_box {
+    flex-grow: 1;
+    border: none;
+    background-color: transparent;
+    height: 100%;
+    outline: none;
+    font-size: 16px;
+    padding: 0;
+}
+
+.search i {
+    color: #555;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.white_box {
+    width: 100%;
+    height: 158px;
+    top: 48px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+/* 1. actions yerinə gələn əsas konteyner */
+.wrapper {
+    display: flex; /* İçindəki elementləri yan-yana düzür */
+    align-items: center; /* Şaquli olaraq ortalayır */
+    gap: 15px; /* Elementlər arasında boşluq yaradır */
+}
+
+/* 2. Login/Register Dropdown düyməsi (Sizin "Daxil ol" düyməniz) */
+.wrapper .btn {
+    /* Bootstrap stillərini ləğv etmək və öz stillərinizi vermək üçün */
+    background-color: transparent !important;
+    border: none !important;
+    color: #333 !important; /* Mətn rəngi */
+    font-weight: 500;
+    padding: 0; /* Padding-i sıfırlayırıq ki, sadə bir mətn kimi görünsün */
+    display: flex;
+    align-items: center;
+    gap: 5px; /* İkon və mətn arasında boşluq */
+}
+
+/* 3. Dropdown-dakı İkonlar */
+.wrapper .btn i.fa-solid.fa-user {
+    font-size: 16px; /* İkonun ölçüsü */
+    color: #555; /* İkonun rəngi */
+}
+
+/* 4. Wishlist və Basket üçün Link və İkon stilləri */
+.wrapper a {
+    text-decoration: none; /* Linklərdəki alt xətti silir */
+    color: #333; /* Linklərin rəngi */
+}
+
+/* İkonların özlərinin stilləri */
+.wrapper i {
+    font-size: 20px; /* İkonların ölçüsü */
+    color: #555; /* İkonların rəngi */
+}
+
+/* 5. Əgər istifadəçi adı görünürsə (Login olandan sonra) */
+.wrapper .username {
+    border: none;
+    background-color: transparent;
+    font-weight: 600;
+    cursor: pointer;
+    color: #333;
+    padding: 0;
+}
+
+/* 6. (Əlavə) Sizin başlığınızda "Sign Up", "Wishlist", "Basket" mətnləri var idi.
+   Müəllimin kodunda bu mətnlər yoxdur. Əgər o mətnləri istəyirsinizsə,
+   sadəcə HTML kodunda ikonların yanına mətn əlavə etməlisiniz.
+*/
+
+.categories {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0px;
+    gap: 50px;
+}
+
+#category-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+
+#banner_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFE2E0;
+    width: 100%;
+    height: 584px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    padding: 60px 100px;
+    position: relative;
+}
+
+
+.banner_content {
+    flex-basis: 40%;
+    padding-right: 50px;
+}
+
+.discount {
+    font-size: 24px;
+    color: #DF4244;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.banner_title {
+    font-size: 31px;
+    font-weight: 700;
+    color: #212121;
+    /* display: inline-block; */
+    padding-bottom: 5px;
+    margin: 0 0 20px 0;
+}
+
+.shop_button {
+    display: inline-block;
+    background-color: #206363;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.shop_button:hover {
+    background-color: #022f2f;
+}
+
+.banner_image {
+    width: 642px;
+    height: 535px;
+    flex-shrink: 0;
+}
+
+#features {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 144px;
+    padding: 0 100px;
+    box-sizing: border-box;
+    background-color: #f1efef;
+}
+
+.feature_item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature_item i {
+    font-size: 24px;
+    color: #007878;
+}
+
+.feature_item p {
+    font-size: 16px;
+    color: #444;
+    font-weight: 500;
+}
+
+
+#category_showcase {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px;
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+
+.category_card {
+    text-align: center;
+    width: 265px;
+    height: 162px;
+    position: relative;
+    background-color: #f1f1f1;
+    margin: 30px;
+    border-radius: 6px;
+}
+
+
+.category_card img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 170px;
+    height: 160;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    object-fit: contain;
+}
+
+
+.category_card p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    margin: 0;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fff;
+}
+
+.container-featured {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section-header h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+}
+
+.view-all {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+
+.product-list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    /* Bütün kartları yuxarıdan hizalayır */
+}
+
+.btn-primary {
+    background-color: white !important;
+    color: #333 !important;
+    border: 1px solid #ccc !important;
+    font-weight: 500;
+    transition: all 0.2s;
+    width: 312px;
+    height: 48px;
+}
+
+.stars {
+    color: #FFDD45;
+}
+
+.current_price {
+    color: #F75145;
+    font-weight: bold;
+    text-align: left;
+}
+
+.badge_new,
+.badge_discount {
+
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    z-index: 10;
+    border: 1px solid;
+    border-radius: 6px;
+    width: 79px;
+    height: 32px;
+    text-align: center;
+    color: white;
+}
+
+.badge_new {
+    background-color: #43D167;
+}
+
+.badge_discount {
+    background-color: #DF4244;
+}
+
+.image_container {
+    position: relative;
+}
+
+.favorite_icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    z-index: 15;
+}
+
+.favorite_icon i {
+    color: #DF4244;
+    /* font-size: 16px; */
+}
+
+.product-image img {
+    height: 408px;
+    width: auto;
+    object-fit: contain;
+}
+
+#bestseller_products {
+    width: 1530px;
+    height: 738px;
+    background-color: #FFF7F7;
+}
+
+.container-bestseller {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+#discount_products {
+    width: 1530px;
+    height: 738px;
+}
+
+.container-discount {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+
+
+
+
+footer {
+    background-color: #f7f7f7; /* Açıq boz fon rəngi */
+    padding-top: 50px; 
+    font-family: sans-serif; 
+}
+.footer-top-row {
+    max-width: 1200px; /* Səhifənin əsas eni */
+    margin: 0 auto; 
+    padding: 0 20px 20px 20px;
+    
+    display: flex;
+    justify-content: space-between; /* Loqo və Axtarışı kənarlara çəkir */
+    align-items: center;
+}
+
+.logo_footer h1 {
+    font-size: 30px; 
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+/* Axtarış çubuğunun konteyneri (əvvəlki hissədən fərqli ola bilər) */
+.search {
+    display: flex;
+    align-items: center;
+    background-color: white; /* Fonu ağ edir */
+    border: 1px solid #ccc; /* Kənar xətt əlavə edir */
+    border-radius: 5px;
+    padding: 0 15px;
+    width: 400px; /* Axtarış çubuğunun enini təyin edir */
+    height: 40px;
+}
+
+.search_box {
+    flex-grow: 1;
+    border: none;
+    background-color: transparent;
+    height: 100%;
+    outline: none;
+    font-size: 14px;
+    padding: 0;
+}
+
+.search i {
+    color: #555;
+    font-size: 16px;
+    cursor: pointer;
+}
+.footer-divider-line {
+    border-top: 1px solid #e0e0e0;
+    max-width: 1200px;
+    margin: 0 auto 30px auto; /* Yuxarı və aşağı boşluqlar əlavə edir */
+}
+.footer-main-content {
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 0 20px 50px 20px;
+    
+    display: flex;
+    justify-content: space-between; 
+    gap: 40px; 
+}
+
+.footer-column {
+    /* Hər sütuna bərabər yer verir, lakin info-column fərqli olacaq */
+    flex-basis: 20%; 
+}
+
+.info-column {
+    flex-basis: 35%; /* İlk sütunu daha geniş edir */
+    font-size: 14px;
+}
+
+.info-column .description {
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.footer-column h4 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Keçidlər üçün stillər */
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-column li {
+    margin-bottom: 8px;
+}
+.footer-column a {
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Kontakt elementləri */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 5px;
+    color: #555;
+    font-size: 14px;
+}
+.contact-item i {
+    color: #888;
+    width: 15px; /* İkonlar üçün sabit en təyin edir */
+    text-align: center;
+}
+
+/* Göndər Düyməsi */
+.send-message-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 15px;
+    border: 1px solid #999;
+    background-color: transparent;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #555;
+}
+.footer-copyright {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-copyright p {
+    font-size: 13px;
+    color: #777;
+    margin: 0;
+}
+
+.social-media-links a {
+    color: #555;
+    font-size: 18px;
+    margin-left: 15px;
+    text-decoration: none;
+}
